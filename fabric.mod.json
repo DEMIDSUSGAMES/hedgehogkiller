@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hedgehogkiller",
+  "version": "${version}",
+  "name": "Ёж-убийца",
+  "description": "Грозный ёж-убийца, ежиные колючки, ежиный глаз и ежиная булава.",
+  "authors": ["Me"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.hedgehogkiller.HedgehogKillerMod"],
+    "client": ["com.hedgehogkiller.client.HedgehogKillerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
